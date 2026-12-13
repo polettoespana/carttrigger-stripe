@@ -2,11 +2,11 @@
 Contributors: polettoespana
 Tags: woocommerce, stripe, payment, checkout, klarna
 Requires at least: 6.3
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
 WC tested up to: 10.7.0
 Requires Plugins: woocommerce
-Stable tag: 1.8.1
+Stable tag: 1.8.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,6 +46,9 @@ To enable Apple Pay, you need to serve a domain verification file provided by St
 4. In the Stripe Dashboard go to **Settings → Payment methods → Apple Pay** and register your domain.
 
 == Changelog ==
+
+= 1.8.2 =
+* Compatibility: WordPress 7.2.
 
 = 1.8.1 =
 * Fix: PHP booleans serialized as 'true'/'false' strings in flatten() — Stripe form-encoded API was receiving 1/0 instead of true/false, causing "Invalid boolean" error on blocks checkout.
